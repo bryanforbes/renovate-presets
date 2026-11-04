@@ -1,0 +1,8 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Base Renovate config for Rust projects",
+  "extends": [
+    "github>bryanforbes/renovate-presets:config-default.json5",
+    "security:minimumReleaseAgeCrate"
+  ]
+}

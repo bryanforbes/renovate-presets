@@ -3,7 +3,8 @@
   "description": "Base Renovate config for Python projects",
   "extends": [
     "github>bryanforbes/renovate-presets:config-default.json5",
-    ":enablePreCommit"
+    ":enablePreCommit",
+    "security:minimumReleaseAgePypi"
   ],
   "ignoreDeps": [
     "python"

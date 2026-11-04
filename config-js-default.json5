@@ -3,12 +3,10 @@
   "description": "Base Renovate config for JavaScript projects",
   "extends": [
     "github>bryanforbes/renovate-presets:config-default.json5",
-    "helpers:disableTypesNodeMajor"
+    "helpers:disableTypesNodeMajor",
+    "security:minimumReleaseAgeNpm"
   ],
   "ignoreDeps": [
     "node"
-  ],
-  "npm": {
-    "minimumReleaseAge": "3 days"
-  }
+  ]
 }

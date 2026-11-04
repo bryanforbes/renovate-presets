@@ -10,19 +10,14 @@
     ":enableVulnerabilityAlerts",
     ":semanticCommits",
     ":semanticPrefixChore",
-    ":configMigration"
+    ":configMigration",
+    ":maintainLockFilesWeekly"
   ],
   "ignorePresets": [
     ":semanticPrefixFixDepsChoreOthers"
   ],
   "minimumReleaseAge": "1 days",
   "internalChecksFilter": "strict",
-  "lockFileMaintenance": {
-    "enabled": true,
-    "extends": [
-      "schedule:daily"
-    ]
-  },
   "packageRules": [
     {
       "matchPackageNames": [
