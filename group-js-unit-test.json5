@@ -4,7 +4,7 @@
   "packageRules": [
     {
       "extends": [
-        "github>bryanforbes/renovate-presets:packages-js-unit-test.json5"
+        "./packages-js-unit-test.json5"
       ],
       "groupName": "JS unit test packages",
       "groupSlug": "js-unit-test"

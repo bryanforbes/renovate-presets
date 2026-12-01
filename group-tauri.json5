@@ -4,14 +4,14 @@
   "packageRules": [
     {
       "extends": [
-        "github>bryanforbes/renovate-presets:packages-tauri.json5"
+        "./packages-tauri.json5"
       ],
       "groupName": "Tauri packages",
       "groupSlug": "tauri"
     },
     {
       "extends": [
-        "github>bryanforbes/renovate-presets:packages-tauri-specta.json5"
+        "./packages-tauri-specta.json5"
       ],
       "groupName": "tauri-specta dependencies",
       "groupSlug": "tauri-specta"

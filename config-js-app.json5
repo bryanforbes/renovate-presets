@@ -3,6 +3,6 @@
   "description": "Renovate config for JavaScript apps",
   "extends": [
     "config:js-app",
-    "github>bryanforbes/renovate-presets:config-js-default.json5"
+    "./config-js-default.json5"
   ]
 }

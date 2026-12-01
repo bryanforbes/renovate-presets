@@ -4,7 +4,7 @@
   "packageRules": [
     {
       "extends": [
-        "github>bryanforbes/renovate-presets:packages-asyncpg.json5"
+        "./packages-asyncpg.json5"
       ],
       "groupName": "asyncpg packages",
       "groupSlug": "asyncpg"

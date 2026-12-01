@@ -4,7 +4,7 @@
   "packageRules": [
     {
       "extends": [
-        "github>bryanforbes/renovate-presets:packages-linters.json5"
+        "./packages-linters.json5"
       ],
       "groupName": "linters"
     }
