@@ -11,7 +11,8 @@
     ":semanticCommits",
     ":semanticPrefixChore",
     ":configMigration",
-    ":maintainLockFilesWeekly"
+    ":maintainLockFilesWeekly",
+    "./packages-hk.json5"
   ],
   "ignorePresets": [
     ":semanticPrefixFixDepsChoreOthers"
